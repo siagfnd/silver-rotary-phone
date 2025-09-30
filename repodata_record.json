@@ -1,0 +1,41 @@
+{
+  "build": "py312haa95532_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "constrains": [
+    "conda-verify >=3.1.0"
+  ],
+  "depends": [
+    "beautifulsoup4",
+    "chardet",
+    "conda >=23.7.0",
+    "conda-index >=0.4.0",
+    "conda-package-handling >=2.2.0",
+    "filelock",
+    "frozendict >=2.4.2",
+    "jinja2 !=3.0.0",
+    "jsonschema >=4.19",
+    "m2-patch >=2.6",
+    "menuinst >=2",
+    "packaging",
+    "pkginfo",
+    "psutil",
+    "py-lief",
+    "python >=3.12,<3.13.0a0",
+    "python-libarchive-c",
+    "pytz",
+    "pyyaml",
+    "requests",
+    "tqdm"
+  ],
+  "fn": "conda-build-24.9.0-py312haa95532_0.conda",
+  "license": "BSD-3-Clause",
+  "md5": "9caf0b474db5ea3306ea78abec556aa6",
+  "name": "conda-build",
+  "sha256": "8b4412278ef1e685b40d9ad665e703a6d14a1d9e8abb8ef4867469fef5ae180d",
+  "size": 780588,
+  "subdir": "win-64",
+  "timestamp": 1726840115000,
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/conda-build-24.9.0-py312haa95532_0.conda",
+  "version": "24.9.0"
+}
